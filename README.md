@@ -3,15 +3,48 @@
 <!-- Animated Header -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:58a6ff,100:1f6feb&height=220&section=header&text=DCDannyCheung&fontSize=75&fontColor=ffffff&fontAlignY=38&desc=%20&animation=twinkling" />
 
-<!-- Typing SVG -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=600&lines=%F0%9F%91%8B+Hello%2C+I'm+DCDannyCheung;%F0%9F%9A%80+Welcome+to+my+GitHub;%F0%9F%92%BB+Always+learning%2C+always+building;%E2%9C%A8+Let's+create+something+amazing" alt="Typing SVG" />
-</a>
+</div>
 
-<!-- Snake Animation -->
-<img width="100%" src="https://github.com/DCDannyCheung/DCDannyCheung/raw/output/github-snake-dark.svg" alt="Snake animation" />
+<div align="center">
+
+<strong>Satellite Engineering · FPGA · Embedded Systems</strong>
 
 </div>
+
+## Interactive Orbit Demo
+
+<a href="https://dcdannycheung.github.io/DCDannyCheung/"><img src="orbit-animation.gif" width="520" alt="Keplerian orbit animation. Opens the interactive ECI-to-perifocal demo." /></a>
+
+[**Open the interactive ECI → Perifocal demo ↗**](https://dcdannycheung.github.io/DCDannyCheung/) to explore how three rotations relate the Earth-centered inertial frame to the orbital plane. The animation above shows a Keplerian orbit from this repository.
+
+## Engineering Projects
+
+### Orbital Mechanics
+
+| Project | What it covers |
+| --- | --- |
+| [GMAT Rendezvous](https://github.com/DCDannyCheung/gmat-rendezvous) | Low Earth orbit phasing, impulsive maneuvers, and differential correction. |
+
+### FPGA and Hardware Design
+
+| Project | What it covers |
+| --- | --- |
+| [AD5791 Waveform Generator](https://github.com/DCDannyCheung/fpga-ad5791-waveform-generator) | FPGA waveform generation and SPI timing for a precision DAC. |
+| [AX309 / AN108 Signal Display](https://github.com/DCDannyCheung/ax309-an108-signal-display) | ADC/DAC experiments and VGA waveform visualization. |
+| [FPGA Power Tree](https://github.com/DCDannyCheung/fpga-power-tree) | Supply rail planning, regulator selection, and sequencing. |
+
+### Embedded Systems and IoT
+
+| Project | What it covers |
+| --- | --- |
+| [GPS Remote Controller](https://github.com/DCDannyCheung/gps-remote-controller) | GPS serial reception, DMA buffering, and display integration. |
+| [STM32 Environmental Sensors](https://github.com/DCDannyCheung/stm32-environment-sensors) | AHT20 and BMP280 drivers and I²C bring-up. |
+| [ADP910 Pressure Sensor](https://github.com/DCDannyCheung/stm32-adp910-pressure-sensor) | Differential-pressure sensing and I²C frame debugging. |
+| [MQTT Environmental Monitor](https://github.com/DCDannyCheung/mqtt-environment-monitor) | Sensor acquisition, ESP networking, and MQTT reporting. |
+| [STM32 Pet Feeder](https://github.com/DCDannyCheung/stm32-pet-feeder) | Motor control, local input, and OLED feedback. |
+| [STM32 Voice-Controlled Car](https://github.com/DCDannyCheung/stm32-voice-controlled-car) | Serial voice commands and motor speed control. |
+
+*AI assisted with organizing this portfolio and preparing the documentation.*
 
 ---
 
@@ -19,8 +52,6 @@
 <div align="center">
 
 ## 🛰️ Kepler Elliptical Orbit
-
-<img src="orbit-animation.gif" width="520" alt="Kepler Elliptical Orbit Animation" />
 
 **正在学习：轨道方程 (Orbital Equations)**
 
@@ -32,7 +63,7 @@
 | `v = √(μ(2/r - 1/a))` | 活力公式 (Vis-Viva) — 瞬时速度 v |
 | `T = 2π√(a³/μ)` | 开普勒第三定律 — 轨道周期 T |
 
-动画演示了开普勒第二定律（等面积定律）：卫星在近日点速度最快，在远地点速度最慢。
+动画演示了开普勒第二定律（等面积定律）：卫星在近地点速度最快，在远地点速度最慢。
 
 **🛠️ 生成方式**
 
