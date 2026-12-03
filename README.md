@@ -17,32 +17,23 @@
 
 [**Open the interactive ECI → Perifocal demo ↗**](https://dcdannycheung.github.io/DCDannyCheung/) to explore how three rotations relate the Earth-centered inertial frame to the orbital plane. The animation above shows a Keplerian orbit from this repository.
 
-## Engineering Projects
+## Featured Projects
 
-### Orbital Mechanics
+| Project | Skills demonstrated | Evidence to open |
+| --- | --- | --- |
+| [GMAT Orbital Rendezvous](https://github.com/DCDannyCheung/gmat-rendezvous) | Orbit targeting, phasing, and relative-state reporting | [Simulation script](https://github.com/DCDannyCheung/gmat-rendezvous/blob/HEAD/Shenzhou21_Rendezvous.script) |
+| [STM32 Sensor Interfaces](https://github.com/DCDannyCheung/stm32-environment-sensors) | Sensor drivers, I²C integration, and bench debugging | [Driver source](https://github.com/DCDannyCheung/stm32-environment-sensors/tree/HEAD/firmware) · [ADP910 debug notes](https://github.com/DCDannyCheung/stm32-adp910-pressure-sensor/blob/HEAD/docs/bench-notes.md) |
+| [FPGA Signal Chain](https://github.com/DCDannyCheung/fpga-ad5791-waveform-generator#fpga-signal-chain-cases) | FPGA waveform generation, SPI interfacing, and ADC-to-VGA visualization | [DAC bench notes](https://github.com/DCDannyCheung/fpga-ad5791-waveform-generator/blob/HEAD/docs/bench-notes.md) · [ADC/VGA case study](https://github.com/DCDannyCheung/ax309-an108-signal-display) |
 
-| Project | What it covers |
+## Embedded & Hardware Labs
+
+| Project | Technical focus |
 | --- | --- |
-| [GMAT Rendezvous](https://github.com/DCDannyCheung/gmat-rendezvous) | Low Earth orbit phasing, impulsive maneuvers, and differential correction. |
-
-### FPGA and Hardware Design
-
-| Project | What it covers |
-| --- | --- |
-| [AD5791 Waveform Generator](https://github.com/DCDannyCheung/fpga-ad5791-waveform-generator) | FPGA waveform generation and SPI timing for a precision DAC. |
-| [AX309 / AN108 Signal Display](https://github.com/DCDannyCheung/ax309-an108-signal-display) | ADC/DAC experiments and VGA waveform visualization. |
-| [FPGA Power Tree](https://github.com/DCDannyCheung/fpga-power-tree) | Supply rail planning, regulator selection, and sequencing. |
-
-### Embedded Systems and IoT
-
-| Project | What it covers |
-| --- | --- |
-| [GPS Remote Controller](https://github.com/DCDannyCheung/gps-remote-controller) | GPS serial reception, DMA buffering, and display integration. |
-| [STM32 Environmental Sensors](https://github.com/DCDannyCheung/stm32-environment-sensors) | AHT20 and BMP280 drivers and I²C bring-up. |
-| [ADP910 Pressure Sensor](https://github.com/DCDannyCheung/stm32-adp910-pressure-sensor) | Differential-pressure sensing and I²C frame debugging. |
-| [MQTT Environmental Monitor](https://github.com/DCDannyCheung/mqtt-environment-monitor) | Sensor acquisition, ESP networking, and MQTT reporting. |
-| [STM32 Pet Feeder](https://github.com/DCDannyCheung/stm32-pet-feeder) | Motor control, local input, and OLED feedback. |
-| [STM32 Voice-Controlled Car](https://github.com/DCDannyCheung/stm32-voice-controlled-car) | Serial voice commands and motor speed control. |
+| [GPS Remote Controller](https://github.com/DCDannyCheung/gps-remote-controller) | UART, DMA reception, and NMEA parsing |
+| [MQTT Environmental Monitor](https://github.com/DCDannyCheung/mqtt-environment-monitor) | Sensor telemetry and ESP networking |
+| [STM32 Pet Feeder](https://github.com/DCDannyCheung/stm32-pet-feeder) | Motor control, keypad input, and OLED feedback |
+| [STM32 Voice-Controlled Car](https://github.com/DCDannyCheung/stm32-voice-controlled-car) | Serial commands and motor speed control |
+| [FPGA Power Tree](https://github.com/DCDannyCheung/fpga-power-tree) | Supply rail planning and regulator selection |
 
 *AI assisted with organizing this portfolio and preparing the documentation.*
 
@@ -91,8 +82,6 @@ x, y = r·cos(nu), r·sin(nu)
 ## 🧑‍💻 About Me
 
 ```yaml
-name: DCDannyCheung
-location: 🌏 China
 current_focus: Orbital mechanics & Kepler's laws
 code_motto: "Code is poetry, keep it clean."
 hobbies: [coding, orbital mechanics, gaming, exploring new tech]
